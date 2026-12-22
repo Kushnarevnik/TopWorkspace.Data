@@ -1,0 +1,12 @@
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\bin\Release\net8.0\Top.Workspace.Core.deps.json
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\bin\Release\net8.0\Top.Workspace.Core.dll
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\bin\Release\net8.0\Top.Workspace.Core.pdb
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.csproj.AssemblyReference.cache
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.GeneratedMSBuildEditorConfig.editorconfig
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.AssemblyInfoInputs.cache
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.AssemblyInfo.cs
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.csproj.CoreCompileInputs.cache
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.dll
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\refint\Top.Workspace.Core.dll
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\Top.Workspace.Core.pdb
+\\mac\Home\Downloads\TopWorkspace-Modern-Complete\Source\Top.Workspace.Core\obj\Release\net8.0\ref\Top.Workspace.Core.dll
